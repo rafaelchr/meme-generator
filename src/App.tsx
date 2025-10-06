@@ -131,9 +131,9 @@ const App = () => {
 
   return (
     <div className="flex justify-center w-full">
-      <div className="max-w-6xl w-full">
-        <div className="text-6xl text-white mt-6">Meme Generator</div>
-        <div className="bg-[oklch(97%_0.001_106.424)] grid grid-cols-2 gap-10 mt-5 p-10 rounded-lg">
+      <div className="px-5 pb-5 md:pb-0 max-w-6xl w-full">
+        <div className="text-4xl md:text-6xl text-white mt-3 md:mt-6">Meme Generator</div>
+        <div className="bg-[oklch(97%_0.001_106.424)] grid md:grid-cols-2 gap-10 mt-3 md:mt-5 p-10 rounded-lg">
           <div className="w-full h-auto relative">
             {preview ? (
               <div ref={memeRef} className="inline-block relative w-full">
